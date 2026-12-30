@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gbodhix | Fast & Reliable Computer & Laptop Repair Service</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for crisp icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        slate: {
+                            850: '#152033',
+                            950: '#0a0f1c',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans antialiased text-slate-800 bg-white selection:bg-cyan-500 selection:text-white">
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2.5 group">
+                    <div class="w-10 h-10 rounded-xl bg-slate-900 flex items-center justify-center text-cyan-400 shadow-md group-hover:bg-cyan-500 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-microchip text-lg"></i>
+                    </div>
+                    <span class="text-2xl font-extrabold tracking-tight text-slate-900">
+                        gbodh<span class="text-cyan-500">ix</span>
+                    </span>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+                    <a href="#services" class="hover:text-cyan-600 transition-colors">Services</a>
+                    <a href="#why-us" class="hover:text-cyan-600 transition-colors">Why Us</a>
+                    <a href="#pricing" class="hover:text-cyan-600 transition-colors">Pricing</a>
+                    <a href="#contact" class="hover:text-cyan-600 transition-colors">Contact</a>
+                </nav>
+
+                <!-- Desktop Action Buttons -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="tel:+919876543210" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition-colors">
+                        <i class="fa-solid fa-phone text-cyan-600"></i>
+                        Call Now
+                    </a>
+                    <a href="https://wa.me/919876543210?text=Hi%20gbodhix%2C%20I%20need%20help%20with%20my%20laptop%2FPC%20repair." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold text-white bg-emerald-500 hover:bg-emerald-600 shadow-sm shadow-emerald-500/20 transition-all">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        WhatsApp Now
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 transition-colors">
+                    <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-5 space-y-2 shadow-lg">
+            <a href="#services" class="block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-cyan-600 mobile-link">Services</a>
+            <a href="#why-us" class="block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-cyan-600 mobile-link">Why Us</a>
+            <a href="#pricing" class="block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-cyan-600 mobile-link">Pricing</a>
+            <a href="#contact" class="block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-cyan-600 mobile-link">Contact</a>
+            <div class="pt-2 grid grid-cols-2 gap-3">
+                <a href="tel:+919876543210" class="flex items-center justify-center gap-2 px-4 py-3 rounded-xl text-sm font-semibold text-slate-800 bg-slate-100">
+                    <i class="fa-solid fa-phone text-cyan-600"></i> Call
+                </a>
+                <a href="https://wa.me/919876543210?text=Hi%20gbodhix%2C%20I%20need%20help%20with%20my%20laptop%2FPC%20repair." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 px-4 py-3 rounded-xl text-sm font-semibold text-white bg-emerald-500">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-slate-950 text-white">
+        <!-- Decorative Background Gradients -->
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(6,182,212,0.18),transparent_45%),radial-gradient(circle_at_bottom_left,rgba(14,165,233,0.12),transparent_40%)]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Hero Copy -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 text-xs font-semibold tracking-wide uppercase">
+                        <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                        Same-Day Diagnosis Available
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        Fast, Reliable <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-400">Laptop & PC Repair</span> You Can Trust.
+                    </h1>
+                    <p class="text-lg text-slate-300 max-w-2xl leading-relaxed">
+                        From slow laptops and broken screens to chip-level motherboard repairs and SSD upgrades—<strong>gbodhix</strong> gets your device running like new with genuine parts and transparent INR pricing.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#book-repair" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-base shadow-lg shadow-cyan-500/25 transition-all">
+                            <i class="fa-solid fa-wrench"></i>
+                            Book a Repair
+                        </a>
+                        <a href="https://wa.me/919876543210?text=Hi%20gbodhix%2C%20I%20want%20a%20quick%20estimate%20for%20my%20device." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-white font-semibold text-base transition-all">
+                            <i class="fa-brands fa-whatsapp text-emerald-400 text-xl"></i>
+                            WhatsApp Support
+                        </a>
+                    </div>
+                    <!-- Trust Badges -->
+                    <div class="flex flex-wrap items-center gap-x-6 gap-y-3 pt-4 text-sm text-slate-400">
+                        <span class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-cyan-400"></i> 30-Day Service Warranty</span>
+                        <span class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-cyan-400"></i> Genuine Spare Parts</span>
+                        <span class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-cyan-400"></i> No Fix, No Fee Diagnosis*</span>
+                    </div>
+                </div>
+
+                <!-- Hero Right Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl">
+                        <div class="flex items-center justify-between pb-5 border-b border-slate-800">
+                            <div>
+                                <p class="text-xs font-semibold uppercase tracking-wider text-cyan-400">Quick Status Check</p>
+                                <h2 class="text-xl font-bold text-white mt-1">Common Repairs We Handle</h2>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-cyan-500/10 flex items-center justify-center text-cyan-400">
+                                <i class="fa-solid fa-laptop-medical text-2xl"></i>
+                            </div>
+                        </div>
+                        <ul class="divide-y divide-slate-800/80 my-4 text-sm">
+                            <li class="py-3 flex items-center justify-between">
+                                <span class="text-slate-300 flex items-center gap-3"><i class="fa-solid fa-bolt text-cyan-400 w-4"></i> Slow Laptop (SSD Upgrade)</span>
+                                <span class="text-white font-semibold">1–2 Hours</span>
+                            </li>
+                            <li class="py-3 flex items-center justify-between">
+                                <span class="text-slate-300 flex items-center gap-3"><i class="fa-brands fa-windows text-cyan-400 w-4"></i> Windows & Driver Setup</span>
+                                <span class="text-white font-semibold">Same Day</span>
+                            </li>
+                            <li class="py-3 flex items-center justify-between">
+                                <span class="text-slate-300 flex items-center gap-3"><i class="fa-solid fa-display text-cyan-400 w-4"></i> Screen / Battery Swap</span>
+                                <span class="text-white font-semibold">2–4 Hours</span>
+                            </li>
+                            <li class="py-3 flex items-center justify-between">
+                                <span class="text-slate-300 flex items-center gap-3"><i class="fa-solid fa-microchip text-cyan-400 w-4"></i> Motherboard Chip-Level</span>
+                                <span class="text-white font-semibold">24–48 Hours</span>
+                            </li>
+                        </ul>
+                        <a href="#pricing" class="block w-full text-center py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-cyan-300 font-semibold text-sm transition-colors">
+                            View Full Pricing Estimates <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <p class="text-sm font-bold uppercase tracking-wider text-cyan-600 mb-2">Our Expertise</p>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Complete Computer & Laptop Services</h2>
+                <p class="text-slate-600 mt-3 text-base">We repair all major brands including HP, Dell, Lenovo, Asus, Acer, MSI, and Apple MacBooks.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm hover:shadow-md hover:border-cyan-300 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-cyan-50 text-cyan-600 flex items-center justify-center mb-5 group-hover:bg-cyan-500 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-laptop text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Laptop & Desktop Repair</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Complete hardware troubleshooting, hinge repair, overheating fixes, thermal paste replacement, and power issues.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm hover:shadow-md hover:border-cyan-300 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-cyan-50 text-cyan-600 flex items-center justify-center mb-5 group-hover:bg-cyan-500 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-hard-drive text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">SSD & RAM Upgrade</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Make your old laptop up to 5x faster with high-speed NVMe/SATA SSD upgrades and dual-channel RAM expansion.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm hover:shadow-md hover:border-cyan-300 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-cyan-50 text-cyan-600 flex items-center justify-center mb-5 group-hover:bg-cyan-500 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-battery-three-quarters text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Screen & Battery Replacement</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Genuine HD/FHD IPS display replacements, keyboard swaps, charging port fixes, and long-lasting battery replacements.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm hover:shadow-md hover:border-cyan-300 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-cyan-50 text-cyan-600 flex items-center justify-center mb-5 group-hover:bg-cyan-500 group-hover:text-white transition-colors">
+                        <i class="fa-brands fa-windows text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Windows & Software Installation</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Clean Windows 10/11 setup, BIOS updates, official drivers, office suites, and system performance optimization.</p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm hover:shadow-md hover:border-cyan-300 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-cyan-50 text-cyan-600 flex items-center justify-center mb-5 group-hover:bg-cyan-500 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-microchip text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Motherboard & Chip-Level Repair</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Expert micro-soldering for dead laptops, short circuits, liquid/water damage, and IC/MOSFET replacements.</p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm hover:shadow-md hover:border-cyan-300 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-cyan-50 text-cyan-600 flex items-center justify-center mb-5 group-hover:bg-cyan-500 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-shield-halved text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Virus Removal & Data Recovery</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Deep malware cleanup, ransomware protection, safe OS backup, and recovery of lost files from HDDs and SSDs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5">
+                    <p class="text-sm font-bold uppercase tracking-wider text-cyan-600 mb-2">Why Choose gbodhix</p>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight">Honest Diagnostics & Quality Repairs, Every Single Time.</h2>
+                    <p class="text-slate-600 mt-4 leading-relaxed">We believe you shouldn't have to guess what's wrong with your computer or overpay for simple fixes. We explain the issue clearly before starting any work.</p>
+                    <div class="mt-8">
+                        <a href="#book-repair" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm transition-colors">
+                            Get a Free Consultation <i class="fa-solid fa-arrow-right text-cyan-400"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 grid sm:grid-cols-2 gap-6">
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/70">
+                        <div class="w-11 h-11 rounded-xl bg-cyan-500 text-white flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-indian-rupee-sign text-lg"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900">Transparent Pricing</h3>
+                        <p class="text-slate-600 text-sm mt-2">Upfront quotes with zero hidden charges. We only begin repair once you approve the estimate.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/70">
+                        <div class="w-11 h-11 rounded-xl bg-cyan-500 text-white flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-gauge-high text-lg"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900">Fast Turnaround</h3>
+                        <p class="text-slate-600 text-sm mt-2">Most software installs, RAM/SSD upgrades, and screen swaps are completed the very same day.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/70">
+                        <div class="w-11 h-11 rounded-xl bg-cyan-500 text-white flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-certificate text-lg"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900">Genuine Parts</h3>
+                        <p class="text-slate-600 text-sm mt-2">We use high-grade, verified OEM spare parts for screens, batteries, SSDs, and keyboards.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/70">
+                        <div class="w-11 h-11 rounded-xl bg-cyan-500 text-white flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-shield-check fa-check-double text-lg"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900">30-Day Service Warranty</h3>
+                        <p class="text-slate-600 text-sm mt-2">Peace of mind guaranteed—every repair comes with a 30-day warranty on workmanship.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Estimates Section -->
+    <section id="pricing" class="py-20 bg-slate-950 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <p class="text-sm font-bold uppercase tracking-wider text-cyan-400 mb-2">Estimated Rates</p>
+                <h2 class="text-3xl sm:text-4xl font-extrabold">Simple Pricing Estimates (INR)</h2>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">Exact pricing depends on your laptop/PC model and spare part availability. No surprises.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-2">
+                            <h3 class="font-bold text-lg text-white">Windows & Driver Setup</h3>
+                            <span class="text-cyan-400 font-extrabold text-xl whitespace-nowrap">₹399 – ₹699</span>
+                        </div>
+                        <p class="text-slate-400 text-sm mt-2">Fresh Windows 10/11 install, essential drivers, and basic optimization.</p>
+                    </div>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-2">
+                            <h3 class="font-bold text-lg text-white">Laptop Cleaning & Paste</h3>
+                            <span class="text-cyan-400 font-extrabold text-xl whitespace-nowrap">₹499 – ₹799</span>
+                        </div>
+                        <p class="text-slate-400 text-sm mt-2">Internal dust removal, fan cleaning, and fresh thermal paste for cooling.</p>
+                    </div>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-2">
+                            <h3 class="font-bold text-lg text-white">SSD Upgrade (incl. OS)</h3>
+                            <span class="text-cyan-400 font-extrabold text-xl whitespace-nowrap">₹1,800+</span>
+                        </div>
+                        <p class="text-slate-400 text-sm mt-2">256GB / 512GB NVMe or SATA SSD + installation & OS cloning.</p>
+                    </div>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-2">
+                            <h3 class="font-bold text-lg text-white">Screen Replacement</h3>
+                            <span class="text-cyan-400 font-extrabold text-xl whitespace-nowrap">₹2,500+</span>
+                        </div>
+                        <p class="text-slate-400 text-sm mt-2">Depending on screen size, resolution (HD/FHD/IPS), and laptop model.</p>
+                    </div>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-2">
+                            <h3 class="font-bold text-lg text-white">Battery Replacement</h3>
+                            <span class="text-cyan-400 font-extrabold text-xl whitespace-nowrap">₹1,400+</span>
+                        </div>
+                        <p class="text-slate-400 text-sm mt-2">High-quality replacement battery with warranty for major brands.</p>
+                    </div>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-2">
+                            <h3 class="font-bold text-lg text-white">Motherboard Chip-Level</h3>
+                            <span class="text-cyan-400 font-extrabold text-xl whitespace-nowrap">₹1,500+</span>
+                        </div>
+                        <p class="text-slate-400 text-sm mt-2">Dead laptop, liquid damage, or IC repair after thorough diagnosis.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Book a Repair / Quick Estimate Form -->
+    <section id="book-repair" class="py-20 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
+                <div class="bg-slate-900 px-6 sm:px-10 py-8 text-white">
+                    <p class="text-xs font-bold uppercase tracking-wider text-cyan-400">Free Quick Estimate</p>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Book a Repair with gbodhix</h2>
+                    <p class="text-slate-300 text-sm mt-2">Fill in your device details below. You can also send this directly to our WhatsApp for an instant reply.</p>
+                </div>
+
+                <div class="p-6 sm:p-10">
+                    <form id="repair-form" class="space-y-6">
+                        <div class="grid sm:grid-cols-2 gap-6">
+                            <!-- Device Type -->
+                            <div>
+                                <label for="deviceType" class="block text-sm font-semibold text-slate-700 mb-2">Device Type *</label>
+                                <select id="deviceType" required class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 transition">
+                                    <option value="">Select your device...</option>
+                                    <option value="Laptop (Windows)">Laptop (Windows)</option>
+                                    <option value="Desktop / Custom PC">Desktop / Custom PC</option>
+                                    <option value="MacBook / iMac">MacBook / iMac</option>
+                                    <option value="All-in-One PC">All-in-One PC</option>
+                                </select>
+                            </div>
+
+                            <!-- Issue -->
+                            <div>
+                                <label for="issueType" class="block text-sm font-semibold text-slate-700 mb-2">Common Issue *</label>
+                                <select id="issueType" required class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 transition">
+                                    <option value="">Select the issue...</option>
+                                    <option value="Slow Performance / SSD Upgrade">Slow Performance / SSD Upgrade</option>
+                                    <option value="Broken Screen / Display Issue">Broken Screen / Display Issue</option>
+                                    <option value="Battery / Charging Problem">Battery / Charging Problem</option>
+                                    <option value="Windows / Software Issue">Windows / Software Issue</option>
+                                    <option value="Not Turning On / Motherboard">Not Turning On / Motherboard</option>
+                                    <option value="Virus Removal / Data Recovery">Virus Removal / Data Recovery</option>
+                                    <option value="Other Issue">Other Issue</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-6">
+                            <!-- Name -->
+                            <div>
+                                <label for="customerName" class="block text-sm font-semibold text-slate-700 mb-2">Your Name *</label>
+                                <input type="text" id="customerName" required placeholder="e.g., Rahul Sharma" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-800 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 transition">
+                            </div>
+
+                            <!-- Phone -->
+                            <div>
+                                <label for="customerPhone" class="block text-sm font-semibold text-slate-700 mb-2">Phone / WhatsApp Number *</label>
+                                <input type="tel" id="customerPhone" required pattern="[0-9]{10}" placeholder="e.g., 9876543210" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-800 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 transition">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="extraNotes" class="block text-sm font-semibold text-slate-700 mb-2">Brand / Model or Extra Details (Optional)</label>
+                            <textarea id="extraNotes" rows="3" placeholder="e.g., Dell Inspiron 15, laptop gets very hot and shuts down..." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-800 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 transition"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-base shadow-lg shadow-cyan-500/20 transition-all">
+                            Submit Request & Get Estimate
+                        </button>
+                    </form>
+
+                    <!-- Instant Confirmation Box (Hidden by default) -->
+                    <div id="confirmation-box" class="hidden mt-6 p-6 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-emerald-500 text-white flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-check text-lg"></i>
+                            </div>
+                            <div class="space-y-3 w-full">
+                                <div>
+                                    <h3 class="text-lg font-bold">Request Received! Thank you.</h3>
+                                    <p id="confirmation-summary" class="text-sm text-emerald-800 mt-1"></p>
+                                </div>
+                                <div class="flex flex-wrap gap-3 pt-1">
+                                    <a id="whatsapp-send-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold transition-colors">
+                                        <i class="fa-brands fa-whatsapp text-base"></i>
+                                        Send Details on WhatsApp
+                                    </a>
+                                    <button id="new-request-btn" type="button" class="px-5 py-2.5 rounded-xl bg-white border border-emerald-300 text-emerald-800 hover:bg-emerald-100 text-sm font-semibold transition-colors">
+                                        Submit Another Request
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="bg-slate-950 text-slate-300 pt-16 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
+                <!-- Brand Info -->
+                <div class="space-y-4">
+                    <a href="#" class="flex items-center gap-2.5">
+                        <div class="w-9 h-9 rounded-lg bg-cyan-500/15 flex items-center justify-center text-cyan-400">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <span class="text-2xl font-extrabold text-white">gbodh<span class="text-cyan-400">ix</span></span>
+                    </a>
+                    <p class="text-sm text-slate-400 leading-relaxed">Your trusted local destination for fast laptop, desktop, and motherboard repairs with genuine parts and transparent pricing.</p>
+                    <a href="https://www.facebook.com/gbodhix/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-900 hover:bg-blue-600 border border-slate-800 text-white text-sm font-semibold transition-colors">
+                        <i class="fa-brands fa-facebook text-base"></i>
+                        Follow us on Facebook
+                    </a>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#services" class="hover:text-cyan-400 transition-colors">Repair Services</a></li>
+                        <li><a href="#why-us" class="hover:text-cyan-400 transition-colors">Why Choose gbodhix</a></li>
+                        <li><a href="#pricing" class="hover:text-cyan-400 transition-colors">Pricing Estimates</a></li>
+                        <li><a href="#book-repair" class="hover:text-cyan-400 transition-colors">Book a Repair</a></li>
+                    </ul>
+                </div>
+
+                <!-- Shop Hours -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Shop Hours</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li class="flex justify-between"><span>Mon – Sat</span> <span class="text-white font-medium">10:00 AM – 8:00 PM</span></li>
+                        <li class="flex justify-between"><span>Sunday</span> <span class="text-cyan-400 font-medium">By Appointment</span></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info (Replace with your real details) -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Contact Us</h4>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-cyan-400 mt-1"></i>
+                            <span>Shop No. 12, Main Market, Your City / Area, India</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-cyan-400"></i>
+                            <a href="tel:+919876543210" class="hover:text-white transition-colors">+91 98765 43210</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-cyan-400"></i>
+                            <a href="mailto:support@gbodhix.in" class="hover:text-white transition-colors">support@gbodhix.in</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; <span id="current-year"></span> gbodhix Computer Repair Service. All rights reserved.</p>
+                <p>Built for speed, reliability & transparency.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        // Set current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            } else {
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            }
+        });
+
+        // Close mobile menu when a link is clicked
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            });
+        });
+
+        // Repair Booking Form Handling
+        const repairForm = document.getElementById('repair-form');
+        const confirmationBox = document.getElementById('confirmation-box');
+        const confirmationSummary = document.getElementById('confirmation-summary');
+        const whatsappSendLink = document.getElementById('whatsapp-send-link');
+        const newRequestBtn = document.getElementById('new-request-btn');
+
+        repairForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const device = document.getElementById('deviceType').value;
+            const issue = document.getElementById('issueType').value;
+            const name = document.getElementById('customerName').value.trim();
+            const phone = document.getElementById('customerPhone').value.trim();
+            const notes = document.getElementById('extraNotes').value.trim();
+
+            // Display confirmation message
+            confirmationSummary.textContent = `Hi ${name}, we have noted your ${device} (${issue}) request. Click below to send it directly to our WhatsApp for an immediate quote.`;
+
+            // Build WhatsApp message
+            const message = `Hi gbodhix! I'd like to book a repair.\n*Name:* ${name}\n*Phone:* ${phone}\n*Device:* ${device}\n*Issue:* ${issue}${notes ? `\n*Details:* ${notes}` : ''}`;
+            whatsappSendLink.href = `https://wa.me/919876543210?text=${encodeURIComponent(message)}`;
+
+            // Show confirmation & hide form
+            repairForm.classList.add('hidden');
+            confirmationBox.classList.remove('hidden');
+        });
+
+        newRequestBtn.addEventListener('click', () => {
+            repairForm.reset();
+            confirmationBox.classList.add('hidden');
+            repairForm.classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>
